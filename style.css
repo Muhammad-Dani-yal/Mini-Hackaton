@@ -1,0 +1,53 @@
+.dancing-script {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    font-family: Arial;
+}
+
+.men-slide1 {
+    margin-bottom: 250px;
+}
+
+.slide-font {
+    font-family: 'Dancing Script';
+}
+
+.slide-font2 {
+    position: absolute;
+    text-align: center;
+    right: 10px;
+    top: -120px;
+}
+
+.text-carousel {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #F3EAD8;
+    color: black;
+
+}
+.dis-text{
+    color: #f3edd8;
+}
+.lat-col{
+    background-color: #F6F6F6;
+}
+.foot-col{
+background-color: #171613;
+}
+.foot-pad{
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 100px;
+}
+.my-icon{
+transition: all .3s ease-out 0s;
+}
+.my-icon:hover{
+  color: red;
+}
